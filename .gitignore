@@ -4,3 +4,8 @@ filekey.pub
 __pycache__/
 *.pyc
 .ipynb_checkpoints/
+
+# Ignore trained model artifacts
+models/
+*.pkl
+*.joblib
