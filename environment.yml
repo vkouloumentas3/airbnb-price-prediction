@@ -1,0 +1,20 @@
+name: airbnb-price-analysis
+channels:
+  - conda-forge
+  - defaults
+
+dependencies:
+  - python=3.11
+  - numpy
+  - pandas
+  - scipy
+  - scikit-learn
+  - matplotlib
+  - seaborn
+  - jupyterlab
+  - ipykernel
+  - pip
+  - pip:
+      # Add extra pip-only packages here if needed
+      # - xgboost
+      # - lightgbm
